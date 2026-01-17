@@ -1,0 +1,301 @@
+marque,modele,prix,type,puissance,consommation,style,description
+Kia,Sorento,90548,Citadine,320,10.0,économique,Voiture fiable et confortable.
+Honda,CR‑V,103172,Sportive,160,8.2,sportif,Bon rapport qualité‑prix avec faible consommation.
+Honda,Accord,69319,Berline,231,5.7,luxe,Voiture fiable et confortable.
+Hyundai,Santa Fe,81482,SUV,115,12.2,économique,"Finition premium, équipement complet."
+Toyota,RAV4,16772,SUV,122,14.0,luxe,Bon rapport qualité‑prix avec faible consommation.
+Honda,CR‑V,28822,Citadine,241,6.8,confort,"Finition premium, équipement complet."
+Kia,Optima,69428,Citadine,342,6.8,luxe,Bon rapport qualité‑prix avec faible consommation.
+Honda,CR‑V,106013,Citadine,454,6.5,économique,"Finition premium, équipement complet."
+Mercedes,GLE350,109264,Sportive,219,5.5,économique,"Finition premium, équipement complet."
+BMW,M3,35695,Citadine,101,8.0,économique,"Finition premium, équipement complet."
+Volkswagen,Golf,70296,Berline,578,8.3,familial,Modèle performant pour conduite sportive.
+Audi,A4,65374,Citadine,365,5.6,confort,"Finition premium, équipement complet."
+Volkswagen,Passat,99783,SUV,482,12.6,sportif,SUV spacieux idéal pour familles.
+Peugeot,2008,39652,Sportive,541,8.1,confort,SUV spacieux idéal pour familles.
+BMW,X3 20i,44389,Sportive,488,11.5,confort,Modèle performant pour conduite sportive.
+Mercedes,C200,84172,Citadine,377,9.4,économique,Bon rapport qualité‑prix avec faible consommation.
+Honda,Accord,99477,Berline,453,13.9,familial,Modèle performant pour conduite sportive.
+Honda,Civic,83949,Sportive,543,9.2,économique,Voiture fiable et confortable.
+Peugeot,3008,112941,Berline,384,12.1,familial,Voiture fiable et confortable.
+Volkswagen,Golf,105163,Berline,278,8.2,familial,SUV spacieux idéal pour familles.
+Renault,Megane,74304,Berline,534,10.1,familial,Modèle performant pour conduite sportive.
+Toyota,RAV4,98690,Berline,509,9.0,confort,"Finition premium, équipement complet."
+Volkswagen,Passat,85311,Berline,318,12.8,luxe,"Finition premium, équipement complet."
+Volkswagen,Passat,103878,Citadine,352,13.0,luxe,Modèle performant pour conduite sportive.
+Honda,Accord,70245,SUV,468,14.0,confort,Voiture fiable et confortable.
+Renault,Kadjar,56248,Sportive,444,5.3,sportif,Bon rapport qualité‑prix avec faible consommation.
+Honda,Civic,71848,SUV,311,10.3,luxe,Modèle performant pour conduite sportive.
+Honda,CR‑V,36600,Berline,340,6.8,luxe,Voiture fiable et confortable.
+Peugeot,2008,86817,Berline,120,8.6,luxe,"Finition premium, équipement complet."
+Mercedes,GLE350,72907,SUV,122,6.3,sportif,Voiture fiable et confortable.
+Audi,A4,111096,Citadine,584,10.0,luxe,"Finition premium, équipement complet."
+Renault,Arkana,63532,Citadine,497,9.4,familial,Voiture fiable et confortable.
+Honda,CR‑V,23177,Berline,201,11.4,sportif,Voiture fiable et confortable.
+Audi,A4,83915,Sportive,319,11.9,économique,Bon rapport qualité‑prix avec faible consommation.
+Toyota,Camry,71428,Citadine,517,12.8,économique,Bon rapport qualité‑prix avec faible consommation.
+Peugeot,3008,119977,Berline,397,6.4,économique,Modèle performant pour conduite sportive.
+Toyota,RAV4,66934,SUV,591,7.9,familial,SUV spacieux idéal pour familles.
+Volkswagen,Golf,98097,Sportive,107,8.8,confort,"Finition premium, équipement complet."
+BMW,X3 20i,15201,Sportive,554,5.7,sportif,SUV spacieux idéal pour familles.
+Mercedes,GLE350,19467,Sportive,592,9.3,luxe,Modèle performant pour conduite sportive.
+Toyota,RAV4,106502,SUV,204,10.3,luxe,Voiture fiable et confortable.
+Mercedes,A45 AMG,87224,Citadine,239,5.4,confort,Bon rapport qualité‑prix avec faible consommation.
+Renault,Arkana,47275,Citadine,231,12.9,économique,Bon rapport qualité‑prix avec faible consommation.
+Renault,Kadjar,56274,Citadine,375,8.7,sportif,Voiture fiable et confortable.
+Peugeot,3008,32890,Citadine,560,6.0,économique,Modèle performant pour conduite sportive.
+Honda,CR‑V,105539,Sportive,522,7.1,sportif,Bon rapport qualité‑prix avec faible consommation.
+Mercedes,C200,85512,Citadine,112,5.2,sportif,Voiture fiable et confortable.
+Hyundai,Santa Fe,77987,Citadine,365,6.1,familial,Bon rapport qualité‑prix avec faible consommation.
+Toyota,Corolla,36298,Citadine,470,6.6,luxe,"Finition premium, équipement complet."
+Renault,Megane,109698,Berline,391,7.8,luxe,Voiture fiable et confortable.
+Mercedes,GLE350,54408,SUV,415,12.9,familial,Voiture fiable et confortable.
+Peugeot,2008,61417,SUV,522,11.7,confort,"Finition premium, équipement complet."
+Peugeot,508,119865,Citadine,433,13.0,confort,"Finition premium, équipement complet."
+Audi,A4,103825,SUV,177,6.3,confort,SUV spacieux idéal pour familles.
+Peugeot,508,37491,Sportive,554,6.7,économique,Voiture fiable et confortable.
+Renault,Arkana,89127,Citadine,271,7.1,économique,Voiture fiable et confortable.
+Hyundai,Elantra,83876,Sportive,365,7.7,confort,Voiture fiable et confortable.
+Kia,Sportage,21938,SUV,560,7.8,luxe,"Finition premium, équipement complet."
+Honda,Accord,68919,Citadine,564,10.8,familial,"Finition premium, équipement complet."
+Hyundai,Tucson,61875,Sportive,341,11.5,familial,Modèle performant pour conduite sportive.
+Audi,A4,51230,Citadine,532,9.7,confort,"Finition premium, équipement complet."
+Mercedes,C200,70707,Berline,551,10.4,confort,Voiture fiable et confortable.
+Toyota,Corolla,27172,Berline,234,10.4,familial,"Finition premium, équipement complet."
+Kia,Sorento,70333,Berline,472,11.5,économique,Modèle performant pour conduite sportive.
+Mercedes,A45 AMG,117048,SUV,216,13.5,sportif,Bon rapport qualité‑prix avec faible consommation.
+Honda,CR‑V,99380,SUV,365,10.1,confort,SUV spacieux idéal pour familles.
+Kia,Sorento,16299,Sportive,465,5.0,confort,Voiture fiable et confortable.
+Toyota,Corolla,104207,Citadine,346,5.9,luxe,"Finition premium, équipement complet."
+BMW,X3 20i,36888,Sportive,101,12.1,luxe,SUV spacieux idéal pour familles.
+Peugeot,508,72534,Berline,476,5.8,économique,Voiture fiable et confortable.
+Renault,Arkana,34828,Berline,522,12.2,confort,Modèle performant pour conduite sportive.
+Mercedes,A45 AMG,45401,Sportive,488,13.8,luxe,SUV spacieux idéal pour familles.
+Hyundai,Elantra,111445,SUV,492,13.0,économique,"Finition premium, équipement complet."
+Kia,Sorento,76191,SUV,252,12.2,économique,Voiture fiable et confortable.
+Toyota,RAV4,55984,Citadine,534,13.8,familial,Modèle performant pour conduite sportive.
+Peugeot,2008,109920,Berline,585,12.5,luxe,SUV spacieux idéal pour familles.
+Mercedes,C200,110834,Berline,507,13.7,sportif,SUV spacieux idéal pour familles.
+Audi,A4,113779,Sportive,350,12.6,sportif,"Finition premium, équipement complet."
+Audi,Q7,25960,SUV,102,7.9,luxe,SUV spacieux idéal pour familles.
+Mercedes,GLE350,17188,SUV,333,4.8,familial,Voiture fiable et confortable.
+Audi,RS3,71562,Citadine,535,10.3,sportif,Voiture fiable et confortable.
+Volkswagen,Tiguan,15516,Sportive,327,11.1,familial,SUV spacieux idéal pour familles.
+Hyundai,Santa Fe,43790,Citadine,445,9.3,familial,Voiture fiable et confortable.
+Toyota,RAV4,109967,Berline,194,7.6,familial,Voiture fiable et confortable.
+Volkswagen,Tiguan,104269,Citadine,501,12.8,sportif,"Finition premium, équipement complet."
+Peugeot,508,22226,SUV,277,12.0,familial,Voiture fiable et confortable.
+Peugeot,508,116495,Berline,484,5.4,sportif,"Finition premium, équipement complet."
+Renault,Arkana,34142,Berline,599,5.7,luxe,SUV spacieux idéal pour familles.
+Mercedes,C200,115459,Berline,346,8.1,luxe,"Finition premium, équipement complet."
+Honda,Civic,30749,Berline,476,5.8,sportif,Modèle performant pour conduite sportive.
+BMW,M3,20319,Sportive,429,5.7,sportif,Voiture fiable et confortable.
+Mercedes,C200,97181,Citadine,338,9.4,familial,Voiture fiable et confortable.
+Peugeot,3008,84502,Sportive,599,7.0,économique,"Finition premium, équipement complet."
+Renault,Arkana,87039,Sportive,243,11.4,sportif,Modèle performant pour conduite sportive.
+Honda,Civic,77317,SUV,480,11.0,luxe,Modèle performant pour conduite sportive.
+BMW,X5 25d,98080,Sportive,144,6.5,sportif,Voiture fiable et confortable.
+Kia,Optima,68795,SUV,131,7.4,confort,Modèle performant pour conduite sportive.
+Peugeot,508,72295,SUV,413,12.9,sportif,Voiture fiable et confortable.
+Volkswagen,Passat,42159,SUV,196,11.1,familial,Modèle performant pour conduite sportive.
+BMW,X5 25d,71290,Berline,216,6.0,économique,Bon rapport qualité‑prix avec faible consommation.
+Hyundai,Elantra,25773,SUV,470,8.0,sportif,SUV spacieux idéal pour familles.
+BMW,M3,59695,SUV,414,11.4,familial,Voiture fiable et confortable.
+Hyundai,Tucson,63689,Citadine,518,5.5,économique,SUV spacieux idéal pour familles.
+Mercedes,GLE350,34802,SUV,596,8.4,économique,"Finition premium, équipement complet."
+BMW,X5 25d,38041,Sportive,506,7.7,confort,"Finition premium, équipement complet."
+Toyota,RAV4,40717,SUV,512,8.3,luxe,Modèle performant pour conduite sportive.
+Honda,CR‑V,41496,Citadine,443,13.1,luxe,Voiture fiable et confortable.
+Toyota,Camry,43912,Berline,127,7.5,sportif,"Finition premium, équipement complet."
+Kia,Optima,115940,Berline,326,4.5,sportif,Bon rapport qualité‑prix avec faible consommation.
+Volkswagen,Golf,96928,Berline,414,8.5,sportif,Voiture fiable et confortable.
+Honda,Accord,29052,SUV,164,4.6,sportif,Bon rapport qualité‑prix avec faible consommation.
+Peugeot,508,44535,Citadine,287,9.7,sportif,Voiture fiable et confortable.
+Hyundai,Tucson,93487,SUV,202,5.1,familial,Bon rapport qualité‑prix avec faible consommation.
+Volkswagen,Tiguan,53840,Sportive,456,6.2,économique,SUV spacieux idéal pour familles.
+Volkswagen,Golf,93452,SUV,287,13.8,économique,SUV spacieux idéal pour familles.
+Audi,RS3,67414,Citadine,115,10.2,confort,Bon rapport qualité‑prix avec faible consommation.
+Renault,Kadjar,68615,SUV,422,13.0,familial,SUV spacieux idéal pour familles.
+Renault,Arkana,43310,Citadine,558,11.7,familial,"Finition premium, équipement complet."
+Hyundai,Santa Fe,102823,Citadine,473,6.8,économique,Bon rapport qualité‑prix avec faible consommation.
+BMW,X3 20i,44683,Citadine,474,10.7,sportif,SUV spacieux idéal pour familles.
+Hyundai,Tucson,50962,Sportive,543,5.0,économique,SUV spacieux idéal pour familles.
+Toyota,RAV4,86285,SUV,485,7.3,confort,Modèle performant pour conduite sportive.
+Hyundai,Elantra,79052,Sportive,448,13.0,confort,Voiture fiable et confortable.
+Mercedes,A45 AMG,94991,Citadine,259,5.9,sportif,Voiture fiable et confortable.
+Volkswagen,Golf,111540,SUV,285,10.4,économique,"Finition premium, équipement complet."
+Toyota,Camry,65135,Berline,469,10.4,familial,Voiture fiable et confortable.
+Honda,CR‑V,33745,SUV,108,11.2,luxe,Modèle performant pour conduite sportive.
+Honda,Civic,32704,SUV,473,6.5,familial,Voiture fiable et confortable.
+Honda,CR‑V,95590,Berline,330,6.4,sportif,"Finition premium, équipement complet."
+Peugeot,2008,54025,Citadine,313,7.0,économique,Voiture fiable et confortable.
+Renault,Megane,95478,Citadine,553,9.5,économique,"Finition premium, équipement complet."
+Kia,Sportage,55055,Berline,543,13.2,sportif,"Finition premium, équipement complet."
+Peugeot,2008,34503,SUV,407,8.2,familial,"Finition premium, équipement complet."
+Mercedes,C200,98530,Sportive,188,11.0,familial,Bon rapport qualité‑prix avec faible consommation.
+Kia,Sportage,77585,Sportive,218,10.9,confort,Voiture fiable et confortable.
+Mercedes,C200,26237,Citadine,150,11.9,luxe,"Finition premium, équipement complet."
+Renault,Kadjar,78587,Citadine,541,11.2,familial,"Finition premium, équipement complet."
+Audi,Q7,58949,Sportive,530,5.5,économique,Voiture fiable et confortable.
+Peugeot,508,22556,SUV,269,9.3,confort,Bon rapport qualité‑prix avec faible consommation.
+BMW,M3,55953,SUV,121,11.3,luxe,Modèle performant pour conduite sportive.
+Honda,Accord,25002,Sportive,151,5.0,confort,Bon rapport qualité‑prix avec faible consommation.
+Toyota,RAV4,93718,SUV,458,12.5,économique,SUV spacieux idéal pour familles.
+Hyundai,Santa Fe,40718,Citadine,224,6.6,confort,Bon rapport qualité‑prix avec faible consommation.
+Toyota,Camry,95099,Berline,237,10.8,familial,Voiture fiable et confortable.
+Honda,CR‑V,36877,Berline,577,13.9,luxe,Voiture fiable et confortable.
+Audi,Q7,63087,Sportive,493,13.1,confort,Voiture fiable et confortable.
+Audi,A4,34432,Sportive,108,12.4,luxe,Bon rapport qualité‑prix avec faible consommation.
+BMW,M3,78213,Sportive,200,9.8,familial,SUV spacieux idéal pour familles.
+Toyota,Corolla,102680,SUV,225,13.3,familial,"Finition premium, équipement complet."
+BMW,X3 20i,52195,Berline,513,5.2,confort,"Finition premium, équipement complet."
+Renault,Arkana,21233,Sportive,572,6.4,familial,Voiture fiable et confortable.
+Hyundai,Elantra,37951,Sportive,580,7.8,luxe,Bon rapport qualité‑prix avec faible consommation.
+Volkswagen,Passat,56397,Sportive,424,11.3,confort,Voiture fiable et confortable.
+Mercedes,GLE350,73436,SUV,111,10.2,confort,"Finition premium, équipement complet."
+Hyundai,Tucson,69365,Sportive,215,6.4,familial,Voiture fiable et confortable.
+Kia,Sorento,59412,Citadine,594,11.8,confort,SUV spacieux idéal pour familles.
+Audi,RS3,89632,Berline,538,13.8,économique,Modèle performant pour conduite sportive.
+Honda,Accord,17533,Sportive,181,7.1,luxe,SUV spacieux idéal pour familles.
+Toyota,Corolla,72862,Berline,161,8.3,confort,Bon rapport qualité‑prix avec faible consommation.
+BMW,X3 20i,40704,Citadine,430,8.8,confort,"Finition premium, équipement complet."
+BMW,X3 20i,101938,Sportive,333,10.8,sportif,SUV spacieux idéal pour familles.
+Toyota,Corolla,32524,Sportive,480,7.6,confort,Voiture fiable et confortable.
+Volkswagen,Passat,31122,Citadine,220,8.5,familial,"Finition premium, équipement complet."
+Renault,Arkana,97856,SUV,432,13.9,sportif,SUV spacieux idéal pour familles.
+Toyota,Corolla,77959,SUV,316,9.9,sportif,Bon rapport qualité‑prix avec faible consommation.
+Hyundai,Tucson,65337,Sportive,202,4.6,familial,"Finition premium, équipement complet."
+Peugeot,508,73717,SUV,321,11.3,confort,"Finition premium, équipement complet."
+Renault,Megane,20552,Sportive,191,10.5,économique,"Finition premium, équipement complet."
+Audi,A4,21903,Citadine,270,12.4,économique,Modèle performant pour conduite sportive.
+Toyota,Corolla,116747,SUV,449,13.1,économique,Voiture fiable et confortable.
+Hyundai,Tucson,61820,SUV,385,13.5,économique,Voiture fiable et confortable.
+Honda,CR‑V,19902,SUV,327,7.8,confort,"Finition premium, équipement complet."
+Hyundai,Tucson,74472,Sportive,354,7.3,sportif,"Finition premium, équipement complet."
+BMW,M3,100849,Berline,419,7.3,sportif,Modèle performant pour conduite sportive.
+Toyota,Camry,76574,Sportive,246,9.8,confort,Modèle performant pour conduite sportive.
+Honda,Civic,58060,Berline,240,12.0,luxe,Bon rapport qualité‑prix avec faible consommation.
+BMW,M3,77844,Citadine,259,12.3,luxe,"Finition premium, équipement complet."
+BMW,M3,24811,SUV,523,13.9,confort,"Finition premium, équipement complet."
+Toyota,RAV4,49807,Citadine,286,12.9,luxe,SUV spacieux idéal pour familles.
+Audi,Q7,90385,Sportive,502,8.9,familial,Voiture fiable et confortable.
+Mercedes,A45 AMG,37548,Citadine,283,4.7,familial,Voiture fiable et confortable.
+Audi,A4,73061,Berline,446,9.5,sportif,"Finition premium, équipement complet."
+Kia,Optima,20446,Citadine,494,12.6,économique,SUV spacieux idéal pour familles.
+Audi,A4,96717,Citadine,431,9.0,luxe,Bon rapport qualité‑prix avec faible consommation.
+Peugeot,2008,39645,Sportive,187,9.4,économique,"Finition premium, équipement complet."
+BMW,M3,64359,Sportive,559,10.3,sportif,SUV spacieux idéal pour familles.
+Toyota,Camry,60403,Berline,180,8.9,familial,"Finition premium, équipement complet."
+Kia,Optima,94685,SUV,233,8.1,économique,SUV spacieux idéal pour familles.
+Mercedes,A45 AMG,38768,SUV,588,7.5,sportif,Voiture fiable et confortable.
+Audi,A4,18987,Berline,557,11.4,familial,Voiture fiable et confortable.
+Toyota,Corolla,81407,Berline,595,12.5,familial,SUV spacieux idéal pour familles.
+Toyota,Corolla,67412,Citadine,143,12.6,économique,"Finition premium, équipement complet."
+Peugeot,3008,41158,Citadine,441,9.6,économique,Bon rapport qualité‑prix avec faible consommation.
+Hyundai,Tucson,24384,Sportive,542,5.6,sportif,"Finition premium, équipement complet."
+Hyundai,Elantra,21157,Sportive,526,5.2,confort,"Finition premium, équipement complet."
+Audi,Q7,118318,Berline,382,6.7,économique,Modèle performant pour conduite sportive.
+Peugeot,2008,53779,Berline,146,9.7,économique,SUV spacieux idéal pour familles.
+Kia,Sportage,81972,Sportive,465,11.0,luxe,Bon rapport qualité‑prix avec faible consommation.
+Honda,Civic,69778,SUV,272,5.3,économique,"Finition premium, équipement complet."
+Kia,Sportage,105697,Berline,599,7.6,luxe,SUV spacieux idéal pour familles.
+Renault,Megane,93988,Sportive,113,8.3,familial,SUV spacieux idéal pour familles.
+BMW,X5 25d,88055,Citadine,463,12.7,luxe,SUV spacieux idéal pour familles.
+Peugeot,508,106024,SUV,136,8.0,économique,"Finition premium, équipement complet."
+Volkswagen,Passat,99026,Citadine,412,6.0,sportif,"Finition premium, équipement complet."
+Hyundai,Santa Fe,41441,Citadine,382,8.7,familial,SUV spacieux idéal pour familles.
+Toyota,RAV4,42601,Sportive,435,12.8,luxe,SUV spacieux idéal pour familles.
+Peugeot,508,77761,Citadine,175,7.1,économique,SUV spacieux idéal pour familles.
+Volkswagen,Golf,108038,Citadine,208,9.8,luxe,Voiture fiable et confortable.
+Volkswagen,Passat,87558,Citadine,589,10.3,économique,Bon rapport qualité‑prix avec faible consommation.
+Honda,Accord,47412,Sportive,426,10.1,sportif,"Finition premium, équipement complet."
+Hyundai,Tucson,53622,Sportive,100,7.2,luxe,Bon rapport qualité‑prix avec faible consommation.
+Hyundai,Tucson,33450,Sportive,142,8.4,sportif,"Finition premium, équipement complet."
+Toyota,RAV4,61300,Berline,123,4.7,économique,Bon rapport qualité‑prix avec faible consommation.
+Toyota,Corolla,94889,Berline,272,13.9,luxe,"Finition premium, équipement complet."
+Renault,Kadjar,83302,Sportive,251,6.1,luxe,"Finition premium, équipement complet."
+Mercedes,A45 AMG,65587,Sportive,354,11.7,sportif,SUV spacieux idéal pour familles.
+Toyota,RAV4,24561,Citadine,571,10.5,sportif,Modèle performant pour conduite sportive.
+Mercedes,C200,81576,Berline,94,9.2,luxe,SUV spacieux idéal pour familles.
+Renault,Megane,67115,Citadine,396,10.0,familial,SUV spacieux idéal pour familles.
+Hyundai,Tucson,74996,Berline,466,10.3,luxe,Modèle performant pour conduite sportive.
+Mercedes,A45 AMG,55716,SUV,197,10.3,sportif,SUV spacieux idéal pour familles.
+Volkswagen,Passat,78507,Berline,392,13.5,familial,"Finition premium, équipement complet."
+Hyundai,Santa Fe,28062,SUV,491,10.2,sportif,SUV spacieux idéal pour familles.
+Mercedes,GLE350,67988,SUV,275,9.7,luxe,Bon rapport qualité‑prix avec faible consommation.
+BMW,X5 25d,65917,SUV,227,11.3,confort,SUV spacieux idéal pour familles.
+Mercedes,A45 AMG,47594,Citadine,296,12.2,sportif,Bon rapport qualité‑prix avec faible consommation.
+Audi,Q7,21145,Sportive,190,7.3,luxe,Voiture fiable et confortable.
+Honda,Accord,44731,Sportive,194,12.6,luxe,"Finition premium, équipement complet."
+Honda,CR‑V,15272,Sportive,169,6.2,sportif,Modèle performant pour conduite sportive.
+Kia,Sportage,114478,SUV,183,6.0,confort,"Finition premium, équipement complet."
+Peugeot,3008,110075,SUV,147,9.7,sportif,SUV spacieux idéal pour familles.
+Peugeot,508,47874,Citadine,220,6.8,confort,Bon rapport qualité‑prix avec faible consommation.
+Mercedes,GLE350,19251,Berline,117,5.4,économique,Modèle performant pour conduite sportive.
+Toyota,Corolla,65750,Citadine,538,9.6,luxe,Modèle performant pour conduite sportive.
+Toyota,RAV4,103089,SUV,247,4.8,familial,"Finition premium, équipement complet."
+Renault,Kadjar,99772,Berline,291,8.7,économique,SUV spacieux idéal pour familles.
+Kia,Sportage,66837,Sportive,243,5.5,confort,Bon rapport qualité‑prix avec faible consommation.
+Hyundai,Tucson,55708,Berline,327,5.9,économique,Modèle performant pour conduite sportive.
+Mercedes,C200,79019,Citadine,92,13.1,luxe,Voiture fiable et confortable.
+BMW,X3 20i,53965,SUV,513,13.4,sportif,"Finition premium, équipement complet."
+Honda,CR‑V,32836,SUV,328,8.5,sportif,Voiture fiable et confortable.
+Hyundai,Santa Fe,94968,Sportive,293,8.2,familial,SUV spacieux idéal pour familles.
+Volkswagen,Golf,93609,SUV,291,11.5,familial,Modèle performant pour conduite sportive.
+Audi,A4,52968,Sportive,562,4.7,économique,SUV spacieux idéal pour familles.
+Hyundai,Elantra,83159,Sportive,224,8.6,luxe,Bon rapport qualité‑prix avec faible consommation.
+Volkswagen,Passat,69676,Citadine,596,8.0,confort,SUV spacieux idéal pour familles.
+Audi,Q7,58947,SUV,324,10.8,luxe,SUV spacieux idéal pour familles.
+BMW,M3,101633,Citadine,192,13.4,familial,Modèle performant pour conduite sportive.
+Toyota,Camry,36757,Sportive,171,8.8,familial,Bon rapport qualité‑prix avec faible consommation.
+Volkswagen,Golf,59638,Berline,119,11.5,luxe,"Finition premium, équipement complet."
+Kia,Optima,111267,SUV,204,11.9,familial,Voiture fiable et confortable.
+Toyota,RAV4,20667,Berline,110,13.6,familial,"Finition premium, équipement complet."
+Toyota,Corolla,23119,Berline,513,10.7,confort,Bon rapport qualité‑prix avec faible consommation.
+Volkswagen,Golf,47011,Berline,279,10.5,économique,Modèle performant pour conduite sportive.
+Honda,Accord,76351,Citadine,221,10.3,confort,Bon rapport qualité‑prix avec faible consommation.
+Toyota,Camry,113101,Sportive,362,11.2,familial,"Finition premium, équipement complet."
+Peugeot,2008,66292,SUV,105,8.7,confort,Bon rapport qualité‑prix avec faible consommation.
+Mercedes,A45 AMG,35316,Citadine,447,6.0,économique,Modèle performant pour conduite sportive.
+BMW,M3,30849,Sportive,454,6.1,familial,Modèle performant pour conduite sportive.
+Peugeot,508,113774,Citadine,395,5.5,sportif,SUV spacieux idéal pour familles.
+Toyota,Corolla,111953,SUV,466,9.4,économique,SUV spacieux idéal pour familles.
+Volkswagen,Passat,108574,Citadine,157,7.5,luxe,"Finition premium, équipement complet."
+Mercedes,A45 AMG,32791,Citadine,563,12.7,économique,"Finition premium, équipement complet."
+Mercedes,GLE350,16371,Sportive,209,6.1,familial,"Finition premium, équipement complet."
+Volkswagen,Passat,67325,Berline,480,8.0,luxe,Bon rapport qualité‑prix avec faible consommation.
+Mercedes,GLE350,118876,SUV,447,13.7,sportif,Modèle performant pour conduite sportive.
+Audi,A4,74045,Sportive,125,5.0,sportif,Voiture fiable et confortable.
+Kia,Optima,38558,Sportive,136,6.9,sportif,SUV spacieux idéal pour familles.
+Audi,A4,82527,SUV,472,7.6,confort,Modèle performant pour conduite sportive.
+Hyundai,Santa Fe,47554,Citadine,600,8.9,économique,SUV spacieux idéal pour familles.
+Peugeot,508,36950,Sportive,184,7.0,luxe,Modèle performant pour conduite sportive.
+Hyundai,Tucson,85239,Citadine,219,6.4,confort,"Finition premium, équipement complet."
+Renault,Arkana,63630,SUV,284,7.7,familial,"Finition premium, équipement complet."
+Renault,Megane,33684,Berline,592,10.6,économique,Bon rapport qualité‑prix avec faible consommation.
+Renault,Arkana,71361,Berline,547,5.8,luxe,SUV spacieux idéal pour familles.
+Toyota,RAV4,18133,SUV,561,13.5,familial,Modèle performant pour conduite sportive.
+Mercedes,C200,97837,SUV,349,5.7,familial,"Finition premium, équipement complet."
+Peugeot,2008,95566,SUV,492,7.0,économique,SUV spacieux idéal pour familles.
+Mercedes,A45 AMG,16549,Berline,466,7.2,familial,SUV spacieux idéal pour familles.
+Renault,Arkana,65059,SUV,570,12.5,sportif,"Finition premium, équipement complet."
+Hyundai,Elantra,78132,Sportive,391,7.9,luxe,"Finition premium, équipement complet."
+Peugeot,3008,52558,Berline,310,7.7,sportif,Bon rapport qualité‑prix avec faible consommation.
+Kia,Sorento,77082,Sportive,178,13.2,luxe,Voiture fiable et confortable.
+Audi,A4,82558,Berline,230,11.2,luxe,Modèle performant pour conduite sportive.
+Toyota,RAV4,84532,Sportive,598,11.9,luxe,Bon rapport qualité‑prix avec faible consommation.
+Volkswagen,Tiguan,57543,Berline,257,10.6,économique,"Finition premium, équipement complet."
+Honda,Accord,51643,Berline,356,5.4,familial,SUV spacieux idéal pour familles.
+Audi,RS3,86326,Berline,162,7.1,luxe,Bon rapport qualité‑prix avec faible consommation.
+Audi,A4,37732,Berline,212,8.3,luxe,SUV spacieux idéal pour familles.
+Honda,CR‑V,118341,Berline,300,6.8,sportif,"Finition premium, équipement complet."
+Audi,RS3,56306,SUV,170,13.9,confort,"Finition premium, équipement complet."
+BMW,X5 25d,15275,Berline,308,6.6,sportif,SUV spacieux idéal pour familles.
+Audi,A4,43595,Sportive,316,11.2,familial,Modèle performant pour conduite sportive.
+BMW,M3,22871,Berline,176,5.6,familial,Bon rapport qualité‑prix avec faible consommation.
+BMW,M3,99217,SUV,446,10.3,sportif,SUV spacieux idéal pour familles.
+Volkswagen,Golf,29389,Berline,212,7.8,luxe,"Finition premium, équipement complet."
+Toyota,Camry,95482,Berline,492,8.6,économique,Voiture fiable et confortable.
+Volkswagen,Golf,54541,Sportive,537,5.9,économique,Bon rapport qualité‑prix avec faible consommation.
+Kia,Sportage,45071,Citadine,334,13.0,familial,Modèle performant pour conduite sportive.
+Honda,Accord,44367,Citadine,556,5.0,économique,Modèle performant pour conduite sportive.
